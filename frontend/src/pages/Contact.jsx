@@ -39,7 +39,7 @@ export default function Contact() {
         <p className="animate-fadeUp">We'd love to hear from you</p>
       </div>
 
-      <section className="section contact-section">
+      <section className="contact-section">
         {/* Info Cards */}
         <div className="contact-info">
           {info.map((item, i) => (
