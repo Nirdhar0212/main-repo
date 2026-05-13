@@ -1,0 +1,112 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #001a4d 0%, #003d82 50%, #0057b8 100%);
+  background-size: 300% 300%;
+  animation: gradientShift 8s ease infinite;
+  padding: 100px 1rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Animated background bubbles */
+.auth-bg { position: absolute; inset: 0; pointer-events: none; }
+.auth-bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0,200,255,0.15), rgba(0,87,184,0.05));
+  border: 1px solid rgba(0,200,255,0.1);
+  animation: float 8s ease-in-out infinite;
+}
+.auth-bubble-1  { width: 80px;  height: 80px;  top: 10%; left: 5%;   animation-delay: 0s; }
+.auth-bubble-2  { width: 50px;  height: 50px;  top: 20%; right: 8%;  animation-delay: 1s; }
+.auth-bubble-3  { width: 120px; height: 120px; top: 60%; left: 3%;   animation-delay: 2s; }
+.auth-bubble-4  { width: 40px;  height: 40px;  bottom: 15%; right: 5%; animation-delay: 0.5s; }
+.auth-bubble-5  { width: 70px;  height: 70px;  top: 40%; right: 3%;  animation-delay: 1.5s; }
+.auth-bubble-6  { width: 30px;  height: 30px;  top: 75%; left: 15%;  animation-delay: 3s; }
+.auth-bubble-7  { width: 90px;  height: 90px;  bottom: 30%; left: 8%; animation-delay: 2.5s; }
+.auth-bubble-8  { width: 55px;  height: 55px;  top: 5%;  right: 20%; animation-delay: 0.8s; }
+.auth-bubble-9  { width: 35px;  height: 35px;  bottom: 10%; left: 30%; animation-delay: 1.8s; }
+.auth-bubble-10 { width: 65px;  height: 65px;  top: 85%; right: 15%; animation-delay: 3.5s; }
+.auth-bubble-11 { width: 45px;  height: 45px;  top: 30%; left: 20%;  animation-delay: 4s; }
+.auth-bubble-12 { width: 100px; height: 100px; bottom: 5%; right: 25%; animation-delay: 2.2s; }
+
+/* Card */
+.auth-card {
+  background: rgba(255,255,255,0.97);
+  border-radius: 24px;
+  padding: 2.5rem 2.5rem;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.3), 0 0 0 1px rgba(0,200,255,0.1);
+  position: relative;
+  z-index: 1;
+}
+.auth-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #0057b8, #00c8ff);
+  border-radius: 24px 24px 0 0;
+}
+
+/* Logo */
+.auth-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+.auth-logo svg { animation: spinSlow 12s linear infinite; filter: drop-shadow(0 0 6px rgba(0,200,255,0.5)); }
+.auth-logo-name { font-size: 1.1rem; font-weight: 800; color: #0057b8; }
+.auth-logo-sub  { font-size: 0.7rem; color: #00c8ff; letter-spacing: 2px; text-transform: uppercase; }
+
+.auth-card h2 { font-size: 1.8rem; font-weight: 800; color: #1a1a2e; margin-bottom: 0.3rem; }
+.auth-desc { color: #888; font-size: 0.9rem; margin-bottom: 1.5rem; }
+
+/* Form */
+.auth-form { display: flex; flex-direction: column; gap: 1rem; }
+.form-group { display: flex; flex-direction: column; gap: 0.35rem; }
+.form-group label { font-size: 0.82rem; font-weight: 600; color: #444; }
+.input-wrap { position: relative; display: flex; align-items: center; }
+.input-icon {
+  position: absolute;
+  left: 0.9rem;
+  font-size: 1rem;
+  pointer-events: none;
+}
+.input-wrap input {
+  width: 100%;
+  padding: 0.75rem 1rem 0.75rem 2.6rem;
+  border: 1.5px solid #e0e8f5;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  color: #333;
+  background: #f8fbff;
+  transition: all 0.3s;
+  outline: none;
+}
+.input-wrap input:focus {
+  border-color: #0057b8;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(0,87,184,0.1);
+}
+
+.auth-btn { width: 100%; font-size: 1rem; padding: 0.9rem; margin-top: 0.5rem; }
+.auth-error { color: #c62828; font-size: 0.85rem; font-weight: 600; }
+.auth-switch { text-align: center; margin-top: 1.2rem; font-size: 0.88rem; color: #666; }
+.auth-switch a { color: #0057b8; font-weight: 700; text-decoration: none; }
+.auth-switch a:hover { color: #00c8ff; }
+
+.spinner {
+  display: inline-block;
+  width: 18px; height: 18px;
+  border: 2px solid rgba(255,255,255,0.4);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
